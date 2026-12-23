@@ -155,7 +155,7 @@ export default {
   perMonth: "/mois",
   perYear: "/an",
   onQuote: "Sur devis",
-  badgeAnnual: "🔥 Économise 58%",
+  badgeAnnual: "🔥 Économise 17%",
   badgeTeam: "Famille & Entreprise",
   planMonthlyFeatures: [
     "📱→💻 Téléphone vers PC illimité",

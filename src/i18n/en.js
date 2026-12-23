@@ -147,7 +147,7 @@ export default {
   perMonth: "/month",
   perYear: "/year",
   onQuote: "On quote",
-  badgeAnnual: "🔥 Save 58%",
+  badgeAnnual: "🔥 Save 17%",
   badgeTeam: "Family & Business",
   planMonthlyFeatures: [
     "📱→💻 Unlimited phone to PC",

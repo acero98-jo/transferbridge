@@ -5,12 +5,12 @@ import { fmt } from "./i18n/index.js";
 
 const PLAN_STYLES = {
   monthly: {
-    icon: "⚡", price: "19.99€",
+    icon: "⚡", price: "4,99 €",
     color: "#3b82f6", colorBg: "rgba(59,130,246,0.12)", colorBorder: "rgba(59,130,246,0.3)",
     checkout: "https://transferbridge.site/checkout.html?plan=monthly",
   },
   annual: {
-    icon: "🚀", price: "99.99€",
+    icon: "🚀", price: "49,99 €",
     color: "#8b5cf6", colorBg: "rgba(139,92,246,0.12)", colorBorder: "rgba(139,92,246,0.3)",
     checkout: "https://transferbridge.site/checkout.html?plan=annual",
   },

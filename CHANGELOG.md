@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.1 — 2026-12-23
+
+- Prix à jour dans l'application et sur la page mobile : Pro Mensuel 4,99 €, Pro Annuel 49,99 € (-17 %).
+- Le mode Relay cloud est coupé dès qu'une licence Pro expire ou est révoquée, même si l'application reste ouverte.
+- Windows : un seul installeur (.exe).
+- Ajout du fichier de licence MIT.
+
 ## 1.3.0 — 2026-09-22
 
 ### À savoir avant de mettre à jour

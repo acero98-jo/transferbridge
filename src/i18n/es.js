@@ -147,7 +147,7 @@ export default {
   perMonth: "/mes",
   perYear: "/año",
   onQuote: "Bajo presupuesto",
-  badgeAnnual: "🔥 Ahorra un 58%",
+  badgeAnnual: "🔥 Ahorra un 17%",
   badgeTeam: "Familia y Empresa",
   planMonthlyFeatures: [
     "📱→💻 Teléfono a PC ilimitado",
